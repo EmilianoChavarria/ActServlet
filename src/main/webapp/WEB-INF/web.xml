@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <servlet>
+        <servlet-name>GeneracionServlet</servlet-name>
+        <servlet-class>com.example.nomenclaturas.servlet.GeneracionServlet</servlet-class>
+    </servlet>
+
+
+    <servlet-mapping>
+        <servlet-name>GeneracionServlet</servlet-name>
+        <url-pattern>/GeneracionServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>NomenclaturaServlet</servlet-name>
+        <servlet-class>com.example.nomenclaturas.servlet.NomenclaturaServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>NomenclaturaServlet</servlet-name>
+        <url-pattern>/NomenclaturaServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Indicar que al entrar a la raíz, vaya al servlet -->
+    <welcome-file-list>
+        <welcome-file>GeneracionServlet</welcome-file>
+    </welcome-file-list>
+
+</web-app>
